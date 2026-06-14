@@ -1,0 +1,329 @@
+[2024-06-15 00:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 24 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 22 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 30 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 24 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 1 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 12:20:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 927 lux. Consider shade for sensitive plants.
+[2024-06-15 13:50:00] [ WARNING] [Soil Moisture] 🏜️ WARNING: Soil moisture LOW at 28.6%. Irrigation needed!
+[2024-06-15 14:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 80.9%. Pump turned OFF.
+[2024-06-15 14:50:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 80.0%. Pump turned OFF.
+[2024-06-15 15:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 79.7%. Pump turned OFF.
+[2024-06-15 15:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 77.5%. Pump turned OFF.
+[2024-06-15 15:20:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 77.0%. Pump turned OFF.
+[2024-06-15 15:30:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 77.6%. Pump turned OFF.
+[2024-06-15 15:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 75.7%. Pump turned OFF.
+[2024-06-15 15:50:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 75.4%. Pump turned OFF.
+[2024-06-15 16:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 75.1%. Pump turned OFF.
+[2024-06-15 16:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.1%. Pump turned OFF.
+[2024-06-15 16:20:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.4%. Pump turned OFF.
+[2024-06-15 16:30:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 71.2%. Pump turned OFF.
+[2024-06-15 16:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.9%. Pump turned OFF.
+[2024-06-15 17:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 70.2%. Pump turned OFF.
+[2024-06-15 18:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 28 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 28 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 21 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 24 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 27 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 30 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 23 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 11:10:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 957 lux. Consider shade for sensitive plants.
+[2024-06-15 11:40:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 969 lux. Consider shade for sensitive plants.
+[2024-06-15 12:30:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 956 lux. Consider shade for sensitive plants.
+[2024-06-15 13:10:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 953 lux. Consider shade for sensitive plants.
+[2024-06-15 13:20:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 907 lux. Consider shade for sensitive plants.
+[2024-06-15 13:40:00] [ WARNING] [Soil Moisture] 🏜️ WARNING: Soil moisture LOW at 29.7%. Irrigation needed!
+[2024-06-15 14:20:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 74.6%. Pump turned OFF.
+[2024-06-15 14:30:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 74.3%. Pump turned OFF.
+[2024-06-15 14:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.6%. Pump turned OFF.
+[2024-06-15 14:50:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 71.4%. Pump turned OFF.
+[2024-06-15 15:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 70.3%. Pump turned OFF.
+[2024-06-15 15:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 71.8%. Pump turned OFF.
+[2024-06-15 18:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 1 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 25 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 1 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 27 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 1 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 21 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 28 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 22 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 1 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 25 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 19 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 19 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 19 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 19 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 11:50:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 953 lux. Consider shade for sensitive plants.
+[2024-06-15 12:00:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 902 lux. Consider shade for sensitive plants.
+[2024-06-15 12:10:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 986 lux. Consider shade for sensitive plants.
+[2024-06-15 12:30:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 910 lux. Consider shade for sensitive plants.
+[2024-06-15 12:50:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 910 lux. Consider shade for sensitive plants.
+[2024-06-15 13:30:00] [ WARNING] [Soil Moisture] 🏜️ WARNING: Soil moisture LOW at 30.0%. Irrigation needed!
+[2024-06-15 13:30:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 935 lux. Consider shade for sensitive plants.
+[2024-06-15 14:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 79.8%. Pump turned OFF.
+[2024-06-15 14:20:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 78.8%. Pump turned OFF.
+[2024-06-15 14:30:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 79.1%. Pump turned OFF.
+[2024-06-15 14:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 77.2%. Pump turned OFF.
+[2024-06-15 14:50:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 76.8%. Pump turned OFF.
+[2024-06-15 15:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 75.8%. Pump turned OFF.
+[2024-06-15 15:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 77.3%. Pump turned OFF.
+[2024-06-15 15:20:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 74.3%. Pump turned OFF.
+[2024-06-15 15:30:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 73.4%. Pump turned OFF.
+[2024-06-15 15:40:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 73.0%. Pump turned OFF.
+[2024-06-15 15:50:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.2%. Pump turned OFF.
+[2024-06-15 16:00:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 71.8%. Pump turned OFF.
+[2024-06-15 16:10:00] [    INFO] [Soil Moisture] 💧 INFO: Soil moisture adequate at 72.2%. Pump turned OFF.
+[2024-06-15 18:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 18:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 19:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 23 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 20:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 17 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 15 lux. Nighttime or heavy cloud cover.
+[2024-06-15 21:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 2 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 22:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 18 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 23:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 23 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 00:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 13 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 6 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 10 lux. Nighttime or heavy cloud cover.
+[2024-06-15 01:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 16 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 11 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 02:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 3 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 7 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 03:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 8 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 22 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 14 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 23 lux. Nighttime or heavy cloud cover.
+[2024-06-15 04:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 21 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 20 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 12 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 4 lux. Nighttime or heavy cloud cover.
+[2024-06-15 05:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 9 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:00:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 5 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:10:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:20:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:30:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:40:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 06:50:00] [    INFO] [Light Intensity] 🌙 INFO: Low light at 0 lux. Nighttime or heavy cloud cover.
+[2024-06-15 11:10:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 918 lux. Consider shade for sensitive plants.
+[2024-06-15 11:20:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 904 lux. Consider shade for sensitive plants.
+[2024-06-15 12:00:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 961 lux. Consider shade for sensitive plants.
+[2024-06-15 12:20:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 941 lux. Consider shade for sensitive plants.
+[2024-06-15 12:30:00] [    INFO] [Light Intensity] ☀️ INFO: High light intensity at 940 lux. Consider shade for sensitive plants.
