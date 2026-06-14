@@ -1,0 +1,15 @@
+# ===========================
+# IoT Smart Agriculture Monitoring System
+# Python Dependencies
+# ===========================
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization (for output chart generation)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+colorama>=0.4.6
