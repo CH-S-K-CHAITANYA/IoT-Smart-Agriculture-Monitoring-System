@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "author": "CH S K CHAITANYA",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 200,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht",
+      "top": 50,
+      "left": 200,
+      "attrs": {
+        "temperature": "28",
+        "humidity": "60"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "soil_pot",
+      "top": 50,
+      "left": 400,
+      "attrs": {
+        "value": "512"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": 50,
+      "left": 550,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic",
+      "top": 400,
+      "left": 100,
+      "attrs": {
+        "distance": "10"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pump_led",
+      "top": 400,
+      "left": 500,
+      "attrs": {
+        "color": "green",
+        "label": "Pump Status"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 400,
+      "left": 460,
+      "attrs": {
+        "value": "220"
+      }
+    }
+  ],
+  "connections": [
+    ["uno:2", "dht:SDA", "green", ["v:50"]],
+    ["uno:5V", "dht:VCC", "red", ["v:30"]],
+    ["uno:GND.1", "dht:GND", "black", ["v:40"]],
+    ["uno:A0", "soil_pot:SIG", "purple", ["v:60"]],
+    ["uno:5V", "soil_pot:VCC", "red", ["v:30"]],
+    ["uno:GND.2", "soil_pot:GND", "black", ["v:40"]],
+    ["uno:A1", "ldr:AO", "orange", ["v:60"]],
+    ["uno:5V", "ldr:VCC", "red", ["v:30"]],
+    ["uno:GND.3", "ldr:GND", "black", ["v:40"]],
+    ["uno:9", "ultrasonic:TRIG", "blue", ["v:80"]],
+    ["uno:10", "ultrasonic:ECHO", "cyan", ["v:90"]],
+    ["uno:5V", "ultrasonic:VCC", "red", ["v:100"]],
+    ["uno:GND.4", "ultrasonic:GND", "black", ["v:110"]],
+    ["uno:13", "r1:1", "green", ["v:120"]],
+    ["r1:2", "pump_led:A", "green", ["v:130"]],
+    ["pump_led:C", "uno:GND.5", "black", ["v:140"]]
+  ]
+}
